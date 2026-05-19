@@ -19,7 +19,7 @@ public class ProductService {
      * @return List<Product>
      */
     public List<Product> getProducts () {
-        return productRepository.getProducts();
+        return productRepository.findAll();
     }
 
     /**
@@ -28,7 +28,7 @@ public class ProductService {
      * @return Returns the Product if found
      */
     public Optional<Product> getById(Integer id) {
-        return productRepository.getById(id);
+        return productRepository.findById(id);
     }
 
     /**
@@ -37,7 +37,7 @@ public class ProductService {
      * @return Returns the added Product
      */
     public Product add(Product product){
-        return productRepository.add(product);
+        return productRepository.save(product);
     }
 
     /**
@@ -45,7 +45,7 @@ public class ProductService {
      * @param productId id of the Product to be deleted
      */
     public void delete(Integer productId){
-        productRepository.delete(productId);
+        productRepository.deleteById(productId);
     }
 
     /**
@@ -55,6 +55,7 @@ public class ProductService {
      * @return Returns the updated Product
      */
     public Product update(Product product, Integer id) {
-        return productRepository.update(product, id);
+        product.setId(id);
+        return productRepository.save(product);
     }
 }

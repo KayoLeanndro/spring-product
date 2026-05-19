@@ -1,14 +1,26 @@
 package com.kl.spring_product.models;
 
+import jakarta.persistence.*;
+
 import java.math.BigDecimal;
 
-
+@Entity
 public class Product {
 
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Integer id;
+
+    @Column(name = "p_name")
     private String name;
+
+    @Column(name = "p_quantity")
     private Integer quantity;
+
+    @Column(name = "p_value")
     private BigDecimal value;
+
+    @Column(name = "p_observation")
     private String observation;
 
     public Integer getId() {
