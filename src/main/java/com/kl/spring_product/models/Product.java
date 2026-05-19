@@ -59,7 +59,7 @@ public class Product {
         return observation;
     }
 
-    public void setObservation(String observacao) {
+    public void setObservation(String observation) {
         this.observation = observation;
     }
 }
