@@ -2,22 +2,22 @@ package com.kl.spring_product.error;
 
 public class ErrorMessage {
 
-    private String titulo;
+    private String title;
     private Integer status;
-    private String mensagem;
+    private String message;
 
-    public ErrorMessage(String titulo, Integer status, String mensagem) {
-        this.titulo = titulo;
+    public ErrorMessage(String title, Integer status, String message) {
+        this.title = title;
         this.status = status;
-        this.mensagem = mensagem;
+        this.message = message;
     }
 
-    public String getTitulo() {
-        return titulo;
+    public String getTitle() {
+        return title;
     }
 
-    public void setTitulo(String titulo) {
-        this.titulo = titulo;
+    public void setTitle(String title) {
+        this.title = title;
     }
 
     public Integer getStatus() {
@@ -28,11 +28,11 @@ public class ErrorMessage {
         this.status = status;
     }
 
-    public String getMensagem() {
-        return mensagem;
+    public String getMessage() {
+        return message;
     }
 
-    public void setMensagem(String mensagem) {
-        this.mensagem = mensagem;
+    public void setMessage(String message) {
+        this.message = message;
     }
 }
