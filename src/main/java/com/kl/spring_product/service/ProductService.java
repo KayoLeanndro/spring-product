@@ -1,5 +1,6 @@
 package com.kl.spring_product.service;
 
+import com.kl.spring_product.dto.ProductDTO;
 import com.kl.spring_product.entity.Product;
 import com.kl.spring_product.repository.ProductRepository;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -18,7 +19,7 @@ public class ProductService {
      * Returns a list of products
      * @return List<Product>
      */
-    public List<Product> getProducts () {
+    public List<ProductDTO> getProducts () {
         return productRepository.findAll();
     }
 
@@ -27,7 +28,7 @@ public class ProductService {
      * @param id of the Product to be found
      * @return Returns the Product if found
      */
-    public Optional<Product> getById(Integer id) {
+    public Optional<ProductDTO> getById(Integer id) {
         return productRepository.findById(id);
     }
 
@@ -36,7 +37,7 @@ public class ProductService {
      * @param product to be added
      * @return Returns the added Product
      */
-    public Product add(Product product){
+    public Product add(ProductDTO product){
         return productRepository.save(product);
     }
 
@@ -54,7 +55,7 @@ public class ProductService {
      * @param id id of the Product to be updated
      * @return Returns the updated Product
      */
-    public Product update(Product product, Integer id) {
+    public Product update(ProductDTO product, Integer id) {
         product.setId(id);
         return productRepository.save(product);
     }

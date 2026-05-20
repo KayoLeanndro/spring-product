@@ -1,4 +1,4 @@
-package com.kl.spring_product.controller;
+package com.kl.spring_product.view.controller;
 
 import com.kl.spring_product.entity.Product;
 import com.kl.spring_product.service.ProductService;
