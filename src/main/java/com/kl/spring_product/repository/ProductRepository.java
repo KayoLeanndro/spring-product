@@ -1,6 +1,6 @@
 package com.kl.spring_product.repository;
 
-import com.kl.spring_product.models.Product;
+import com.kl.spring_product.entity.Product;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 

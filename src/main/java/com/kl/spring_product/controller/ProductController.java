@@ -1,7 +1,7 @@
-package com.kl.spring_product.controllers;
+package com.kl.spring_product.controller;
 
-import com.kl.spring_product.models.Product;
-import com.kl.spring_product.services.ProductService;
+import com.kl.spring_product.entity.Product;
+import com.kl.spring_product.service.ProductService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
 

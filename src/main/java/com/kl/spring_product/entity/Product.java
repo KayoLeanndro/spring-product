@@ -1,4 +1,4 @@
-package com.kl.spring_product.models;
+package com.kl.spring_product.entity;
 
 import jakarta.persistence.*;
 

@@ -1,6 +1,6 @@
-package com.kl.spring_product.services;
+package com.kl.spring_product.service;
 
-import com.kl.spring_product.models.Product;
+import com.kl.spring_product.entity.Product;
 import com.kl.spring_product.repository.ProductRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;

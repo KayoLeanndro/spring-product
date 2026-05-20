@@ -1,4 +1,4 @@
-package com.kl.spring_product.handler;
+package com.kl.spring_product.exception.handler;
 
 import com.kl.spring_product.error.ErrorMessage;
 import com.kl.spring_product.exception.ResourceNotFoundException;
