@@ -1,13 +1,11 @@
 package com.kl.spring_product.view.controller;
 
 import com.kl.spring_product.dto.ProductDTO;
-import com.kl.spring_product.repository.ProductRepository;
 import com.kl.spring_product.service.ProductService;
 import com.kl.spring_product.view.model.ProductRequest;
 import com.kl.spring_product.view.model.ProductResponse;
 import lombok.RequiredArgsConstructor;
 import org.modelmapper.ModelMapper;
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;

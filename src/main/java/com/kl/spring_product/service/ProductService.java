@@ -6,7 +6,6 @@ import com.kl.spring_product.exception.ResourceNotFoundException;
 import com.kl.spring_product.repository.ProductRepository;
 import lombok.RequiredArgsConstructor;
 import org.modelmapper.ModelMapper;
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
